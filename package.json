@@ -1,0 +1,1 @@
+{"name":"@hayate-agent/sdk","version":"0.1.0","type":"module","exports":{".":"./dashboard/client.js","./http":"./dashboard/http-client.js","./agent":"./dashboard/public/agent-kind.js"},"scripts":{"test":"node --test test/*.test.mjs"}}
